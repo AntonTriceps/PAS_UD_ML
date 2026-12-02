@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "seed": 20261007,
+  "city": "Казань",
+  "timezone": "Europe/Moscow",
+  "latitude": 55.7961,
+  "longitude": 49.1064,
+  "building_count": 30,
+  "history_start": "2024-10-01",
+  "history_end": "2026-09-30",
+  "replay_end": "2026-10-07",
+  "weather_model": "era5",
+  "weather_daily_variables": [
+    "temperature_2m_mean",
+    "temperature_2m_min",
+    "temperature_2m_max",
+    "precipitation_sum"
+  ]
+}

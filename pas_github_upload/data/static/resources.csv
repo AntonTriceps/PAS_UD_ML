@@ -1,0 +1,4 @@
+resource_type,resource_name,unit
+cold_water,Холодная вода,m3
+hot_water,Горячая вода,m3
+heat,Тепло на отопление,Gcal

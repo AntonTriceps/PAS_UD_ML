@@ -1,0 +1,73 @@
+:root {
+  color-scheme: light;
+  --paper: #f3f5f2;
+  --ink: #172f2b;
+  --muted: #536661;
+  --line: #dce5df;
+  --accent: #006755;
+  --warm: #ad4b2d;
+  font: 15px/1.5 system-ui, -apple-system, sans-serif;
+}
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+body { margin: 0; color: var(--ink); background: var(--paper) }
+.top { background: #103c32; color: white; border-bottom: 4px solid #a7c7a6 }
+.top-inner { margin: 0 auto; max-width: 1330px; display: flex; align-items: center; gap: 34px; padding: 0 30px }
+.brand { font-size: 20px; font-weight: 760; white-space: nowrap; letter-spacing: -.03em }
+.brand span { color: #b9d8b8 }
+.top a { color: inherit; text-decoration: none }
+nav { display: flex; align-items: stretch; gap: 15px }
+nav a { display: block; padding: 19px 10px 16px; border-bottom: 3px solid transparent }
+nav a[aria-current="page"] { border-color: #bde0a9; font-weight: 700 }
+.location { margin-left: auto; font-size: 13px; color: #d0e3db }
+main, footer { max-width: 1330px; padding: 22px 30px; margin: auto }
+.intro { display: flex; justify-content: space-between; gap: 12px; align-items: end; margin: 10px 0 23px }
+h1 { margin: 0; font-size: clamp(29px, 4vw, 45px); letter-spacing: -.055em; line-height: 1.15 }
+h2 { font-size: 19px; line-height: 1.25; margin: 0; letter-spacing: -.025em }
+p { margin: 5px 0 0; color: var(--muted) }
+.updated { color: var(--muted); font-size: 12px; text-align: right }
+.filters { display: flex; flex-wrap: wrap; align-items: end; gap: 12px; margin-bottom: 20px }
+label { display: grid; flex: 1 1 115px; color: var(--muted); gap: 4px; font-size: 12px; font-weight: 650 }
+input, select, button { height: 39px; border: 1px solid #b9cbc2; border-radius: 6px; color: var(--ink); background: white; padding: 0 9px; font: inherit; min-width: 0 }
+button { padding: 0 15px; border-color: var(--accent); background: var(--accent); color: white; font-weight: 650; cursor: pointer }
+button:hover { background: #005443 }
+a:focus-visible, input:focus-visible, select:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid #e0955b; outline-offset: 3px }
+.kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px }
+.kpi, .panel { background: white; border: 1px solid var(--line); border-radius: 9px; padding: 16px }
+.kpi { border-top: 3px solid #90b8a2; min-width: 0 }
+.kpi span { display: block; font-size: 13px; color: var(--muted) }
+.kpi strong { display: block; margin-top: 4px; font-size: clamp(18px, 2.7vw, 31px); letter-spacing: -.045em; overflow-wrap: anywhere }
+.panel { margin-bottom: 14px; padding: 19px; min-width: 0 }
+.panel-head { display: flex; justify-content: space-between; align-items: start; gap: 10px; margin-bottom: 10px }
+.panel-head p { font-size: 13px }
+.chip { padding: 4px 8px; border-radius: 5px; background: #edf5ef; white-space: nowrap; font-size: 12px }
+canvas { display: block; width: 100%; height: 280px }
+.chart-note { min-height: 23px; font-size: 12px }
+.columns { display: grid; grid-template-columns: 1fr 1fr; gap: 14px }
+.table-wrap { overflow: auto; max-height: 390px }
+table { border-collapse: collapse; width: 100%; font-size: 13px; text-align: left; font-variant-numeric: tabular-nums }
+th, td { padding: 8px 10px 8px 0; border-bottom: 1px solid var(--line); vertical-align: top; overflow-wrap: anywhere }
+th { position: sticky; top: 0; background: white; color: var(--muted) }
+tr:last-child td { border-bottom: 0 }
+.numeric { text-align: right; white-space: nowrap }
+.bad { color: #8d361d; font-weight: 725 }
+.forecast-value { font-size: 25px; font-weight: 750; letter-spacing: -.04em }
+.forecast-box { margin-bottom: 12px }
+.error { margin: 0 0 12px; color: #842e20; border: 1px solid #e4ad9c; padding: 9px 14px; background: #fff3ef; border-radius: 6px }
+details { border-top: 1px solid var(--line); padding: 9px 0 0; margin-top: 8px }
+summary { cursor: pointer; color: var(--accent); font-weight: 650 }
+.lineage { justify-content: start; gap: 14px }
+.lineage label { flex-grow: 0; min-width: 155px }
+footer { color: var(--muted); font-size: 12px; padding-top: 4px }
+@media (max-width: 760px) {
+  .top-inner,main,footer { padding-left: 15px; padding-right: 15px }
+  .top-inner { gap: 10px; flex-wrap: wrap }
+  .brand { font-size: 16px }
+  nav { gap: 2px }
+  nav a { padding: 14px 6px 11px; font-size: 13px }
+  .location { display: none }
+  .intro { align-items: start; flex-direction: column }
+  .columns { grid-template-columns: 1fr }
+  .kpis { grid-template-columns: 1fr 1fr }
+  .panel { padding: 13px }
+}

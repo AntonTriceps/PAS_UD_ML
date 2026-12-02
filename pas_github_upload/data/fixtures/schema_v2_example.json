@@ -1,0 +1,19 @@
+{
+  "note": "Не поддерживать автоматически до миграции контракта",
+  "rows": [
+    {
+      "schema_version": "2.0",
+      "event_id": "M001_COLD_WATER:2025-02-16T00:00:00+03:00",
+      "source_id": "synthetic_meters",
+      "meter_id": "M001_COLD_WATER",
+      "building_external_id": "UCH_DOM_001",
+      "observed_at": "2025-02-16T00:00:00+03:00",
+      "resource_type": "cold_water",
+      "reading": "8562.682",
+      "unit": "m3",
+      "reading_kind": "regular",
+      "is_synthetic": true,
+      "device_status": "ok"
+    }
+  ]
+}

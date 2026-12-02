@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Вода и тепло · Казань</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="top-inner">
+      <a class="brand" href="#overview">Вода <span>и</span> тепло</a>
+      <nav aria-label="Разделы">
+        <a id="tab-overview" href="#overview">Потребление</a>
+        <a id="tab-operations" href="#operations">Поток данных</a>
+      </nav>
+      <span class="location">Казань · учебный набор</span>
+    </div>
+  </header>
+  <main>
+    <div id="error" class="error" role="alert" hidden></div>
+    <section id="overview">
+      <div class="intro">
+        <div><h1>Потребление ресурсов</h1><p>Учебная группа многоквартирных домов в Казани.</p></div>
+        <div class="updated" id="overview-updated" aria-live="polite"></div>
+      </div>
+      <form class="filters" id="filters">
+        <label>Ресурс<select name="resource"></select></label>
+        <label>Район<select name="district"></select></label>
+        <label>Дом<select name="building"></select></label>
+        <label>С даты<input name="from" type="date"></label>
+        <label>По дату<input name="to" type="date"></label>
+        <label>Шаг<select name="grain"><option value="day">День</option><option value="month">Месяц</option></select></label>
+        <button type="submit">Показать</button>
+      </form>
+      <div id="overview-kpis" class="kpis"></div>
+      <section class="panel">
+        <div class="panel-head"><div><h2>Динамика потребления</h2><p id="chart-subtitle"></p></div><b id="chart-unit" class="chip"></b></div>
+        <canvas id="chart" role="img" aria-label="График потребления по времени"></canvas>
+        <p class="chart-note" id="chart-note" aria-live="polite"></p>
+        <details><summary>Значения графика</summary><div id="series-values"></div></details>
+      </section>
+      <div class="columns">
+        <section class="panel"><div class="panel-head"><div><h2>Дома</h2><p>Итоги за выбранный период</p></div></div><div id="buildings"></div></section>
+        <section class="panel"><div class="panel-head"><div><h2>Прогноз отопления</h2><p>Один день вперёд для всей группы домов</p></div></div>
+          <div id="forecast"></div><div id="metrics"></div>
+        </section>
+      </div>
+    </section>
+    <section id="operations" hidden>
+      <div class="intro">
+        <div><h1>Поток данных</h1><p>Свежесть источников, проверки качества и происхождение показателей.</p></div>
+        <div class="updated" id="operations-updated" aria-live="polite"></div>
+      </div>
+      <div id="operations-kpis" class="kpis"></div>
+      <section class="panel"><div class="panel-head"><div><h2>Контроль качества</h2><p>Результаты последнего успешного расчёта</p></div></div><div id="quality"></div></section>
+      <section class="panel">
+        <div class="panel-head"><div><h2>Происхождение расхода</h2><p>Исходные показания и файлы для строки суточной витрины</p></div></div>
+        <form class="filters lineage" id="trace"><label>Дата<input name="date" type="date" required></label>
+          <label>Дом<select name="building"></select></label><label>Ресурс<select name="resource"></select></label>
+          <button type="submit">Найти источники</button>
+        </form>
+        <div id="lineage"></div>
+      </section>
+      <div class="columns">
+        <section class="panel"><div class="panel-head"><h2>Загрузки</h2></div><div id="loads"></div></section>
+        <section class="panel"><div class="panel-head"><h2>Обработка и прогноз</h2></div><div id="runs"></div></section>
+      </div>
+      <section class="panel"><details><summary>Карантин</summary><div id="quarantine"></div></details>
+        <details><summary>Каталог данных</summary><div id="catalog"></div></details>
+        <details><summary>Изменения справочников</summary><div id="history"></div></details>
+      </section>
+    </section>
+  </main>
+  <footer>Мониторинг жилых домов · потребление синтетическое, погода получена из Open-Meteo</footer>
+</body>
+</html>

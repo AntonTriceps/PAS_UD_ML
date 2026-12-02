@@ -1,0 +1,15 @@
+{
+  "source_id": "open_meteo_era5",
+  "request_url": "https://archive-api.open-meteo.com/v1/archive?latitude=55.7961&longitude=49.1064&start_date=2024-10-01&end_date=2026-10-07&daily=temperature_2m_mean%2Ctemperature_2m_min%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Europe%2FMoscow&models=era5",
+  "documentation_url": "https://open-meteo.com/en/docs/historical-weather-api",
+  "provider": "Open-Meteo",
+  "underlying_dataset": "ERA5 / Copernicus Climate Change Service",
+  "license": "CC BY 4.0 (Open-Meteo attribution required)",
+  "retrieved_at": "2026-10-14T10:08:25.127253+00:00",
+  "response_sha256": "ff5e2ff2c7263c625c0d61fb92973b7072372157d7b839ef0074add540f4861b",
+  "requested_latitude": 55.7961,
+  "requested_longitude": 49.1064,
+  "returned_latitude": 55.75,
+  "returned_longitude": 49.0,
+  "note": "Реанализ для одной ячейки города, не измерения у каждого дома."
+}

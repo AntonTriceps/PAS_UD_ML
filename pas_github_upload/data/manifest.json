@@ -1,0 +1,185 @@
+{
+  "configuration": {
+    "schema_version": "1.0",
+    "seed": 20261007,
+    "city": "Казань",
+    "timezone": "Europe/Moscow",
+    "latitude": 55.7961,
+    "longitude": 49.1064,
+    "building_count": 30,
+    "history_start": "2024-10-01",
+    "history_end": "2026-09-30",
+    "replay_end": "2026-10-07",
+    "weather_model": "era5",
+    "weather_daily_variables": [
+      "temperature_2m_mean",
+      "temperature_2m_min",
+      "temperature_2m_max",
+      "precipitation_sum"
+    ]
+  },
+  "files": [
+    {
+      "path": "data/external/open_meteo_response.json",
+      "bytes": 24309,
+      "sha256": "ff5e2ff2c7263c625c0d61fb92973b7072372157d7b839ef0074add540f4861b"
+    },
+    {
+      "path": "data/external/weather_provenance.json",
+      "bytes": 938,
+      "sha256": "bd540ab7c1395ef1bc10b62848dc4f5da2ae3143da8c246ff15166e85b004e5f"
+    },
+    {
+      "path": "data/fixtures/entity_resolution_example.json",
+      "bytes": 471,
+      "sha256": "0af50d6659794486afd24dcfa5db4376adcb2a8f96e49281d957cafe8b7f6902"
+    },
+    {
+      "path": "data/fixtures/expected_issues.csv",
+      "bytes": 1245,
+      "sha256": "c33f49ba311629e86f1f5c173b64d7a1da8730927b08c4848065ccbed2882a3b",
+      "rows": 8
+    },
+    {
+      "path": "data/fixtures/readings_with_errors.csv",
+      "bytes": 13507,
+      "sha256": "7970df4faa3fd6a01693a2108d6b1e5011792bee93c8fa0dca8ec5fcaaa23af8",
+      "rows": 91
+    },
+    {
+      "path": "data/fixtures/schema_v2_example.json",
+      "bytes": 583,
+      "sha256": "0fbf46673a3ab95c60ff8883345613a859847f9b7ce2987837156596b14fec03"
+    },
+    {
+      "path": "data/reference/consumption_daily_expected.csv",
+      "bytes": 4688121,
+      "sha256": "b15c639b854eb894e2d7ca63d464a8aef530e0572a701e085623b2fe3c5dcd94",
+      "rows": 66330
+    },
+    {
+      "path": "data/reference/consumption_monthly_expected.csv",
+      "bytes": 103690,
+      "sha256": "3de7d2bb67d3c88cb9ea16c220dcb6596e13a67bfe49cec6a58edff156ed0354",
+      "rows": 2250
+    },
+    {
+      "path": "data/reference/weather_daily.csv",
+      "bytes": 44630,
+      "sha256": "b98ce4859422309575d9480347473822973d0a09aa141ac63173cbbe98fe9413",
+      "rows": 737
+    },
+    {
+      "path": "data/replay/meters/2026-10-01.csv",
+      "bytes": 13381,
+      "sha256": "49674ab14891b741bd650eee91126e39e835939735c60e91e1704fa1f12d22c8",
+      "rows": 90
+    },
+    {
+      "path": "data/replay/meters/2026-10-02.csv",
+      "bytes": 13381,
+      "sha256": "eaa2661b73f21bab8607b9083122d745612b27b7b0417ddcf5d2afb767208e89",
+      "rows": 90
+    },
+    {
+      "path": "data/replay/meters/2026-10-03.csv",
+      "bytes": 13381,
+      "sha256": "02f62d7008de3703a664369b506437c34d23bcb90304d83c8ff0699a7b6815f7",
+      "rows": 90
+    },
+    {
+      "path": "data/replay/meters/2026-10-04.csv",
+      "bytes": 13381,
+      "sha256": "010291958abad44ea5b9a962600cf3a18184e363f11d9efb272c9ec020dd04fc",
+      "rows": 90
+    },
+    {
+      "path": "data/replay/meters/2026-10-05.csv",
+      "bytes": 13381,
+      "sha256": "897a45c401662e7c68f1a4dfef43e46ff0175bbf301149167a1af1f121999c4d",
+      "rows": 90
+    },
+    {
+      "path": "data/replay/meters/2026-10-06.csv",
+      "bytes": 13381,
+      "sha256": "60b3890d6288a9d3be7db11e981ebd42f0bd3d8cdc75c209e152686796d498fb",
+      "rows": 90
+    },
+    {
+      "path": "data/replay/meters/2026-10-07.csv",
+      "bytes": 13381,
+      "sha256": "53b8e1bde520a2baaa22c997c0e24647461eff45be4ce251d777f4feb661de55",
+      "rows": 90
+    },
+    {
+      "path": "data/replay/weather/2026-10-01.json",
+      "bytes": 349,
+      "sha256": "ea51026467adc231ad50f618694e43834a67aed1286ec5712370fffc6b0754f3"
+    },
+    {
+      "path": "data/replay/weather/2026-10-02.json",
+      "bytes": 348,
+      "sha256": "7bac2249ef87cccbabf33d2b2e4a4edeb37adf84e440dc4c334fe29b743d82fc"
+    },
+    {
+      "path": "data/replay/weather/2026-10-03.json",
+      "bytes": 348,
+      "sha256": "e7b9c8683ad50cd41340d3adad6b6e053397d1f6ee17943b3a018e1ab75c580d"
+    },
+    {
+      "path": "data/replay/weather/2026-10-04.json",
+      "bytes": 348,
+      "sha256": "8ec320ffb465cd9e5396cadd189f2ad86f2cfc2e5a8a28874ebd32fff503be79"
+    },
+    {
+      "path": "data/replay/weather/2026-10-05.json",
+      "bytes": 349,
+      "sha256": "c075699e765708572b635ff04f0e7b95666b4018f3693153e9ab931ac5f7147d"
+    },
+    {
+      "path": "data/replay/weather/2026-10-06.json",
+      "bytes": 350,
+      "sha256": "c3bafd4391bd2dc193402b9e1322011d36c5d538b40cd96890b11b082487651b"
+    },
+    {
+      "path": "data/replay/weather/2026-10-07.json",
+      "bytes": 350,
+      "sha256": "52b89c1f06b8709a28f060bfc6570558fa16780c50e2b474114bd79753b754d5"
+    },
+    {
+      "path": "data/source/meters/history.csv",
+      "bytes": 9673236,
+      "sha256": "e65b1085f869d0cbc2ad7f48d820fae33106916c61b666adaf296c5ae69eb6f0",
+      "rows": 65790
+    },
+    {
+      "path": "data/source/weather/history.json",
+      "bytes": 197486,
+      "sha256": "32e4a17831da6ad8cdc23eea7cd3309b0d7f5983b63419a176203e8b3a24fe51"
+    },
+    {
+      "path": "data/static/building_aliases.csv",
+      "bytes": 1924,
+      "sha256": "abd1f0f7419d01c85986026f2e30e8061cc2699288797c4f183d7c8af9b56f85",
+      "rows": 60
+    },
+    {
+      "path": "data/static/buildings.csv",
+      "bytes": 4539,
+      "sha256": "92eb4cf9c08848f813e88831cdbe624f1aca7610417a6c027c8838296d7f27ba",
+      "rows": 30
+    },
+    {
+      "path": "data/static/meters.csv",
+      "bytes": 4296,
+      "sha256": "068c1e1f9bf9abb1df82a0078c47ef8e0360547f612151d100cab1013f8e6d22",
+      "rows": 90
+    },
+    {
+      "path": "data/static/resources.csv",
+      "bytes": 155,
+      "sha256": "e7e81e768e98be36608d46ee0e590bc6f80518ab453a9e1b5bcaa83b995acb97",
+      "rows": 3
+    }
+  ]
+}

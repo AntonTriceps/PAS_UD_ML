@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "source_id": "open_meteo_era5",
+  "rows": [
+    {
+      "date": "2026-10-02",
+      "location_id": "KZN_CITY",
+      "temperature_mean_c": 4.8,
+      "temperature_min_c": 3.0,
+      "temperature_max_c": 7.4,
+      "precipitation_mm": 0.5,
+      "source_id": "open_meteo_era5",
+      "is_synthetic": false
+    }
+  ]
+}

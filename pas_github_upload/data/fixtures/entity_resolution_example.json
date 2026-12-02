@@ -1,0 +1,18 @@
+{
+  "rows": [
+    {
+      "schema_version": "1.0",
+      "event_id": "M001_COLD_WATER:2025-02-16T00:00:00+03:00",
+      "source_id": "legacy_fixture",
+      "meter_id": "M001_COLD_WATER",
+      "building_external_id": "HOUSE-1",
+      "observed_at": "2025-02-16T00:00:00+03:00",
+      "resource_type": "cold_water",
+      "reading": "8562.682",
+      "unit": "m3",
+      "reading_kind": "regular",
+      "is_synthetic": true
+    }
+  ],
+  "expected_building_id": "B001"
+}

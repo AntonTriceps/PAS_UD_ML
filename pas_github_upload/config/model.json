@@ -1,0 +1,9 @@
+{
+  "target": "heat_gcal",
+  "horizon_days": 1,
+  "validation_start": "2025-10-01",
+  "test_start": "2026-01-01",
+  "test_end": "2026-09-30",
+  "ridge_penalties": [0.1, 1, 10, 100],
+  "minimum_training_days": 90
+}
